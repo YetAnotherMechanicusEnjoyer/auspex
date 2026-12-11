@@ -1,0 +1,3 @@
+[submodule "vendor/libasm"]
+	path = vendor/libasm
+	url = git@github.com:YetAnotherMechanicusEnjoyer/libasm.git
